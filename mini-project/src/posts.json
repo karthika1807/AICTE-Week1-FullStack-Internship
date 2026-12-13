@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "category": "React",
+    "author": "Karthika",
+    "content": "React is a JavaScript library used to build interactive user interfaces."
+  },
+  {
+    "id": 2,
+    "title": "HTML and CSS Basics",
+    "category": "Web Development",
+    "author": "Karthika",
+    "content": "HTML structures web pages while CSS makes them attractive and responsive."
+  },
+  {
+    "id": 3,
+    "title": "Understanding JavaScript",
+    "category": "JavaScript",
+    "author": "Karthika",
+    "content": "JavaScript adds functionality and interactivity to websites."
+  },
+  {
+    "id": 4,
+    "title": "React Components",
+    "category": "React",
+    "author": "Karthika",
+    "content": "Components are reusable building blocks of React applications."
+  },
+  {
+    "id": 5,
+    "title": "Responsive Web Design",
+    "category": "Web Development",
+    "author": "Karthika",
+    "content": "Responsive design helps websites adapt to different screen sizes."
+  }
+]

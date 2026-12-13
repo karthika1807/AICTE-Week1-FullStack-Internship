@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": 1,
+    "name": "Creamy White Pasta",
+    "category": "Dinner",
+    "time": "25 mins",
+    "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=600",
+    "description": "Delicious creamy pasta with a rich white sauce.",
+    "ingredients": ["Pasta", "Milk", "Butter", "Cheese", "Garlic"],
+    "instructions": "Boil the pasta. Prepare a sauce using butter, garlic, milk and cheese. Mix the cooked pasta into the sauce and serve."
+  },
+  {
+    "id": 2,
+    "name": "Chocolate Pancakes",
+    "category": "Breakfast",
+    "time": "15 mins",
+    "image": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=600",
+    "description": "Soft pancakes topped with delicious chocolate.",
+    "ingredients": ["Flour", "Milk", "Egg", "Sugar", "Chocolate"],
+    "instructions": "Mix flour, milk, egg and sugar into a smooth batter. Cook small portions on a pan. Add chocolate topping and serve."
+  },
+  {
+    "id": 3,
+    "name": "Fresh Fruit Salad",
+    "category": "Healthy",
+    "time": "10 mins",
+    "image": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=600",
+    "description": "A refreshing bowl of colorful and healthy fruits.",
+    "ingredients": ["Apple", "Banana", "Orange", "Grapes", "Honey"],
+    "instructions": "Wash and chop all the fruits. Mix them in a bowl. Add a little honey and enjoy fresh."
+  },
+  {
+    "id": 4,
+    "name": "Veggie Sandwich",
+    "category": "Breakfast",
+    "time": "10 mins",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600",
+    "description": "A tasty sandwich filled with fresh vegetables.",
+    "ingredients": ["Bread", "Tomato", "Cucumber", "Cheese", "Butter"],
+    "instructions": "Spread butter on the bread. Add sliced vegetables and cheese. Close the sandwich and toast until golden."
+  },
+  {
+    "id": 5,
+    "name": "Vegetable Fried Rice",
+    "category": "Dinner",
+    "time": "20 mins",
+    "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600",
+    "description": "Flavorful fried rice mixed with colorful vegetables.",
+    "ingredients": ["Rice", "Carrot", "Beans", "Onion", "Soy Sauce"],
+    "instructions": "Cook the rice. Saute chopped vegetables in a pan. Add rice and soy sauce. Mix well and serve hot."
+  },
+  {
+    "id": 6,
+    "name": "Strawberry Smoothie",
+    "category": "Healthy",
+    "time": "5 mins",
+    "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=600",
+    "description": "A cool and creamy strawberry drink.",
+    "ingredients": ["Strawberries", "Milk", "Yogurt", "Honey"],
+    "instructions": "Add strawberries, milk, yogurt and honey to a blender. Blend until smooth and serve chilled."
+  }
+]

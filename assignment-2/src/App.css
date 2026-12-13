@@ -1,0 +1,115 @@
+
+.header {
+  background: #172554;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  background: linear-gradient(135deg, #4338ca, #0891b2);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.summary {
+  text-align: center;
+  background: white;
+  margin: 30px auto;
+  padding: 25px;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #00000012;
+}
+
+.summary h1 {
+  color: #0891b2;
+}
+
+.form-section,
+.components-section {
+  padding: 40px 8%;
+  text-align: center;
+}
+
+.form {
+  max-width: 400px;
+  margin: 25px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input,
+.form select {
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000012;
+}
+
+.card h2 {
+  color: #0891b2;
+}
+
+.custom-btn {
+  background: #4338ca;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.custom-btn:hover {
+  background: #312e81;
+}
+
+.footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}
